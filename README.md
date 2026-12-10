@@ -51,14 +51,14 @@ I'm a passionate programmer from Egypt who loves to code and create innovative s
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://github-readme-activity-graphkayan.vercel.app/graph?username=kady-x&theme=react-dark&bg_color=151B23&point=FFFFFF&hide_border=true&line=e8e3c5&color=e8e3c5&radius=10&height=400"
+        srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kady-x&theme=react-dark&bg_color=151B23&point=FFFFFF&hide_border=true&line=e8e3c5&color=e8e3c5&radius=10&height=400"
       />
       <source
         media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-        srcset="https://github-readme-activity-graphkayan.vercel.app/graph?username=kady-x&theme=minimal&bg_color=FAF7FC&point=3D3347&hide_border=true&line=e8e3c5&color=e8e3c5&radius=10&height=400"
+        srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kady-x&theme=minimal&bg_color=FAF7FC&point=3D3347&hide_border=true&line=e8e3c5&color=e8e3c5&radius=10&height=400"
       />
       <img
-        src="https://github-readme-activity-graphkayan.vercel.app/graph?username=kady-x&theme=minimal&bg_color=FAF7FC&point=3D3347&hide_border=true&line=e8e3c5&color=e8e3c5&radius=10&height=400"
+        src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kady-x&theme=minimal&bg_color=FAF7FC&point=3D3347&hide_border=true&line=e8e3c5&color=e8e3c5&radius=10&height=400"
         height="276.5vh"
         alt="elkady's contribution graph"
       />
